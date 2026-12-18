@@ -1,15 +1,19 @@
 {
   "name": "VASEWAY POSTERS",
   "short_name": "VASEWAY",
+  "description": "VASEWAY POSTERS - Premium Posters",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "/vaseway/",
+  "scope": "/vaseway/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#000000",
   "theme_color": "#a855f7",
+  "categories": ["shopping", "lifestyle"],
   "icons": [
-    {
-      "src": "icon.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
+    {"src": "icon.png","sizes": "192x192","type": "image/png","purpose": "any"},
+    {"src": "icon.png","sizes": "512x512","type": "image/png","purpose": "any"},
+    {"src": "icon.png","sizes": "512x512","type": "image/png","purpose": "maskable"}
   ]
 }
