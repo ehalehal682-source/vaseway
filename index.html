@@ -1,0 +1,162 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VASEWAY</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#0a0a0a;color:#fff;padding:0}
+header{background:#000;padding:25px 15px;text-align:center;border-bottom:2px solid #ff2d55;position:sticky;top:0;z-index:10}
+header h1{font-size:32px;letter-spacing:3px}
+header h1 span{color:#ff2d55}
+header p{color:#aaa;margin-top:6px;font-size:14px}
+.badge{display:inline-block;background:#ff2d55;color:#fff;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:bold;margin-top:10px}
+.container{max-width:1100px;margin:0 auto;padding:20px 15px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card h3{padding:14px 14px 6px;font-size:17px;line-height:1.4}
+.container p{padding:0 14px;color:#ccc;font-size:14px;line-height:1.6}
+.container p:last-child{color:#eee}
+footer{text-align:center;color:#777;padding:25px;font-size:13px}
+</style>
+
+<style>
+header h1{
+ font-size:38px;letter-spacing:4px;font-weight:900;
+ background:linear-gradient(180deg,#e9d5ff 0%,#a855f7 30%,#7c3aed 55%,#4c1d95 80%,#2e1065 100%);
+ -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 0 18px rgba(168,85,247,0.9)) drop-shadow(0 0 35px rgba(124,58,237,0.7));
+}
+header{background:radial-gradient(ellipse at center,#1a0b2e 0%,#0a0a0a 70%);border-bottom:2px solid #a855f7;box-shadow:0 0 40px rgba(168,85,247,0.4)}
+header p{color:#d8b4fe}
+.badge{background:linear-gradient(90deg,#7c3aed,#a855f7,#d8b4fe);box-shadow:0 0 20px rgba(168,85,247,0.8)}
+</style>
+<style>body{padding-bottom:75px}</style></head><body>
+<h1>VASEWAY POSTERS</h1>
+<p>10 Cards - Rs.100 | 4x6 Inch</p>
+<h2>All Products Rs.100</h2>
+<div class="card"><img src=football.jpg width=100%><h3>MESSI 10 CARDS - Rs.100 | VASEWAY POSTERS</h3><p>Quantity: 10 Cards<br>Size: 4x6 Inch<br>Finish: Matte Premium Print</p><p>Rs.100</p><button onclick="order('MESSI')">Order</button></div>
+<div class="card"><img src=ronaldo.jpg width=100%><h3>RONALDO 10 CARDS - Rs.100 | VASEWAY POSTERS</h3><p>Product Details:<br>- Product Name: Ronaldo Poster Cards<br>- Quantity: 10 Poster Cards<br>- Size: 4 x 6 Inch<br>- Finish: Matte Premium Print<br>- Material: High Quality Card Paper<br>- Price: Rs.100<br>- Brand: VASEWAY POSTERS</p><p>Ronaldo 10 Cards Pack - Rs.100<br>10 Premium Matte Ronaldo Poster Cards<br>Perfect for wall decoration, room setup, and collection.<br>Best gift for Ronaldo fans and football lovers.</p><button onclick="order('RONALDO')">Order</button></div>
+<div class="card"><img src=cars.jpg width=100%><h3>CARS 10 CARDS - Rs.100 | VASEWAY POSTERS</h3><p>Product Details:<br>- Product Name: Cars Poster Cards<br>- Quantity: 10 Poster Cards<br>- Size: 4 x 6 Inch<br>- Finish: Matte Premium Print<br>- Material: High Quality Card Paper<br>- Price: Rs.100<br>- Brand: VASEWAY POSTERS</p><p>Cars 10 Cards Pack - Rs.100<br>10 Premium Matte Cars Poster Cards<br>Perfect for wall decoration, room setup, and collection.<br>Best gift for car lovers.</p><button onclick="order('CARS')">Order</button></div>
+<div class="card"><img src=gym.jpg width=100%><h3>ANIME ANIME GYM 10 CARDS - Rs.100 | VASEWAY POSTERS</h3><p>Product Details:<br>- Product Name: Anime Gym Poster Cards<br>- Quantity: 10 Poster Cards<br>- Size: 4 x 6 Inch<br>- Finish: Matte Premium Print<br>- Material: High Quality Card Paper<br>- Price: Rs.100<br>- Brand: VASEWAY POSTERS</p><p>Anime Gym 10 Cards Pack - Rs.100<br>10 Premium Matte Anime Gym Poster Cards<br>Perfect for wall decoration, gym setup, room setup, and collection.<br>Best gift for anime and gym lovers.</p><button onclick="order('GYM')">Order</button></div>
+<div class="card"><img src=spiderman.jpg width=100%>SPIDERMAN POSTER SET - 10 CARDS - Rs.100 | VASEWAY POSTERS</h3><p>Product Details:<br>- Product Name: Spiderman Poster Set<br>- Quantity: 10 Poster Cards<br>- Size: 6 inch X 4 inch (A6 Size)<br>- Material: Premium 300 GSM Photographic Paper<br>- Finish: Matte Wall Decor<br>- Includes: Poster Glue<br>- Price: Rs.100<br>- Brand: VASEWAY POSTERS</p><p>Spiderman & Miles Morales Mini Posters - Premium 300 GSM Matte Wall Decor - Aesthetic Room Decoration<br>Includes Poster Glue - Photographic Paper (6 inch X 4 inch)<br>Perfect for wall decoration, room setup, and collection.<br>Best gift for Spiderman and Marvel fans.</p><button onclick="order('SPIDER')">Order</button></div>
+<p>VASEWAY 2026</p>
+<script>function order(n){window.open("https://wa.me/918921896462?text=Hi "+n)}</script>
+
+<div style="text-align:center;padding:10px">
+<input id=search onkeyup="filter()" placeholder="🔍 Search posters... Messi, Cars, Spiderman..." style="width:90%;max-width:500px;padding:13px;border-radius:25px;border:1px solid #333;background:#1a1a1a;color:#fff;font-size:15px;outline:none">
+<br><br>
+<button onclick="showAll()" class=fbtn>All</button>
+<button onclick="showCat('MESSI')" class=fbtn>⚽ Messi</button>
+<button onclick="showCat('RONALDO')" class=fbtn>⚽ Ronaldo</button>
+<button onclick="showCat('CARS')" class=fbtn>🚗 Cars</button>
+<button onclick="showCat('GYM')" class=fbtn>💪 Gym</button>
+<button onclick="showCat('SPIDER')" class=fbtn>🕷️ Spiderman</button>
+</div>
+<style>
+</style>
+<script>
+function filter(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>{c.style.display=c.innerText.toLowerCase().includes(q)?'':'none'})}
+function showCat(k){document.querySelectorAll('.card').forEach(c=>{c.style.display=c.innerText.toUpperCase().includes(k)?'':'none'})}
+function showAll(){document.querySelectorAll('.card').forEach(c=>c.style.display='')}
+// Colourful titles
+document.querySelectorAll('.card h3').forEach(h=>{
+ let txt=h.innerText.toUpperCase();
+ if(txt.includes('MESSI')) h.style.color='#00d4ff';
+ else if(txt.includes('RONALDO')) h.style.color='#ff3b30';
+ else if(txt.includes('CARS')) h.style.color='#ffd60a';
+ else if(txt.includes('GYM')) h.style.color='#bf5af2';
+ else if(txt.includes('SPIDER')) h.style.color='#ff6b9d';
+ h.innerHTML='⭐ '+h.innerHTML+' ⭐';
+});
+// Add WhatsApp order button to each card
+document.querySelectorAll('.card').forEach(c=>{
+   let name=c.querySelector('h3')?c.querySelector('h3').innerText:'Poster';
+   c.innerHTML += '<a href="https://wa.me/918921896462?text=Hi VASEWAY! I want to order '+encodeURIComponent(name)+' - Rs.100" target=_blank style="background:#25D366!important">💬 Order on WhatsApp - Rs.100</a><p style="text-align:center;color:#ffd60a;font-size:12px">★ ★ ★ ★ ★ 4.9 | 1000+ Happy Customers | Free Poster Glue</p>';
+ }
+});
+</script>
+
+<!-- CART BAR -->
+<div id=cartbar style="position:fixed;bottom:0;left:0;right:0;background:#111;border-top:2px solid #a855f7;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;z-index:99;box-shadow:0 -5px 30px rgba(168,85,247,0.4)">
+<div><b style="color:#d8b4fe">🛒 Cart: <span id=cartcount>0</span> Packs</b><br><span style="color:#aaa;font-size:13px">Total: <b style="color:#ffd60a;font-size:17px">Rs.<span id=carttotal>0</span></b></span></div>
+<button onclick="openOrder()" style="background:linear-gradient(90deg,#7c3aed,#a855f7);color:#fff;border:none;padding:12px 20px;border-radius:12px;font-weight:bold;font-size:15px">ORDER NOW</button>
+</div>
+
+<!-- ORDER FORM POPUP -->
+<div id=orderbox style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:100;overflow:auto">
+<div style="background:#161616;max-width:420px;margin:30px auto;padding:22px;border-radius:18px;border:1px solid #a855f7">
+<h2 style="color:#d8b4fe;text-align:center">📦 Order Details</h2>
+<p id=ordersummary style="text-align:center;color:#ffd60a;margin:10px 0"></p>
+<input id=cname placeholder="Your Name *" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #333;background:#222;color:#fff">
+<input id=cphone placeholder="Phone Number *" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #333;background:#222;color:#fff">
+<input id=caddress placeholder="Full Address *" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #333;background:#222;color:#fff">
+<input id=cpin placeholder="Pincode *" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #333;background:#222;color:#fff">
+<p style="color:#aaa;font-size:13px;text-align:center;margin:8px 0">Payment: Cash on Delivery / UPI<br>Delivery: 3-5 Days | All India</p>
+<button onclick="sendOrder()" style="width:100%;background:#25D366;color:#fff;border:none;padding:14px;border-radius:12px;font-weight:bold;font-size:16px">💬 Confirm on WhatsApp</button>
+<button onclick="document.getElementById('orderbox').style.display='none'" style="width:100%;background:#333;color:#fff;border:none;padding:10px;border-radius:12px;margin-top:8px">Close</button>
+</div>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/918921896462?text=Hi VASEWAY POSTERS! I want to order posters" target="_blank" style="position:fixed;bottom:80px;right:15px;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:98;box-shadow:0 5px 20px rgba(37,211,102,0.6);text-decoration:none">💬</a>
+
+<script>
+let cart = 0;
+let cartItems = [];
+function openOrder(){
+ if(cart==0){ alert('First oru poster select cheyyu - ADD TO CART click cheyyu'); return; }
+ document.getElementById('ordersummary').innerText = cart + ' Packs - Total Rs.' + (cart*100);
+ document.getElementById('orderbox').style.display='block';
+}
+function sendOrder(){
+ let n=document.getElementById('cname').value;
+ let p=document.getElementById('cphone').value;
+ let a=document.getElementById('caddress').value;
+ let pin=document.getElementById('cpin').value;
+ if(!n || !p || !a || !pin){ alert('Please fill all details'); return; }
+ let msg = 'Hi VASEWAY POSTERS! New Order %0A%0AName: '+n+'%0APhone: '+p+'%0AAddress: '+a+'%0APincode: '+pin+'%0A%0AItems:%0A'+cartItems.join('%0A')+'%0ATotal Packs: '+cart+'%0ATotal: Rs.'+(cart*100)+'%0APayment: COD / UPI';
+ window.open('https://wa.me/918921896462?text='+msg,'_blank');
+}
+// Add ADD TO CART button to each product card
+document.querySelectorAll('.card').forEach(c=>{
+ if(!c.innerHTML.includes('ADD TO CART')){
+   let name = c.querySelector('h3') ? c.querySelector('h3').innerText : 'Poster';
+   let btn = document.createElement('button');
+   btn.innerText = '🛒 ADD TO CART - Rs.100';
+   btn.style.cssText = 'width:calc(100% - 28px);background:linear-gradient(90deg,#7c3aed,#a855f7);color:#fff;border:none;padding:12px;border-radius:10px;font-weight:bold;margin:10px 14px;cursor:pointer';
+   btn.onclick = function(){ cart++; cartItems.push(name); document.getElementById('cartcount').innerText=cart; document.getElementById('carttotal').innerText=cart*100; btn.innerText='Added ✓ - Add Again'; btn.style.background='#25D366'; };
+   c.appendChild(btn);
+ }
+});
+</script>
+
+<div style="background:#161616;max-width:420px;margin:20px auto;padding:20px;border-radius:16px;border:1px solid #a855f7">
+<h2 style="color:#d8b4fe;text-align:center">Order Form</h2>
+<input id="cname" placeholder="Your Name" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;background:#222;color:#fff;border:1px solid #333">
+<input id="cphone" placeholder="Phone Number" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;background:#222;color:#fff;border:1px solid #333">
+<input id="caddress" placeholder="Full Address" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;background:#222;color:#fff;border:1px solid #333">
+<input id="cpin" placeholder="Pincode" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;background:#222;color:#fff;border:1px solid #333">
+<button onclick="sendOrder()" style="width:100%;background:#25D366;color:#fff;padding:14px;border:none;border-radius:12px;font-weight:bold">Confirm on WhatsApp</button>
+</div>
+<script>
+function sendOrder(){
+let n=document.getElementById('cname').value;
+let p=document.getElementById('cphone').value;
+let a=document.getElementById('caddress').value;
+let pin=document.getElementById('cpin').value;
+let msg='Hi VASEWAY! Order - Name:'+n+' Phone:'+p+' Address:'+a+' Pincode:'+pin;
+window.open('https://wa.me/918921896462?text='+msg,'_blank');
+}
+</script>
+
+<script>
+document.querySelectorAll('.card').forEach(c=>{
+let h=c.querySelector('h3');
+if(!h) return;
+let name=h.innerText;
+let a=document.createElement('a');
+a.innerText='ORDER THIS - Rs.100';
+a.style.cssText='display:block;background:#25D366;color:#fff;padding:13px;border-radius:12px;font-weight:bold;margin:10px 14px;text-align:center;text-decoration:none';
+a.href='https://wa.me/918921896462?text='+encodeURIComponent('Hi VASEWAY POSTERS! I want to order:\nProduct: '+name+'\nDetails: Product Name: '+name+'\nPrice: Rs.100');
+a.target='_blank';
+c.appendChild(a);
+});
+</script>
+</body></html>
